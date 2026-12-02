@@ -4,7 +4,7 @@ Speech transcription, streaming recognition, grammars, voice activity detection,
 
 ```sh
 git submodule update --init --recursive
-make SCHEME=/path/to/chez-10.4.1/scheme build     # needs cc, c++, cmake, git
+make SCHEME=/path/to/chez-10.4.1/scheme build     # needs cc, c++ (C++17), CMake 3.18, git
 make models                                       # about 2.5 GB, into ~/.cache/chez-parakeet/models; needs curl, sha256sum
 make SCHEME=/path/to/chez-10.4.1/scheme test
 make SCHEME=/path/to/chez-10.4.1/scheme test-asan
