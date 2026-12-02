@@ -1,6 +1,6 @@
 # chez-parakeet
 
-Speech transcription, streaming recognition, grammars, voice activity detection, speaker identification, diarization and sound events for threaded Chez Scheme 10.4.1, on parakeet.cpp.
+Speech transcription, streaming recognition, grammars, voice activity detection, speaker identification, diarization and sound events for threaded Chez Scheme 10.4.1 or later, on parakeet.cpp.
 
 ```sh
 git submodule update --init --recursive
